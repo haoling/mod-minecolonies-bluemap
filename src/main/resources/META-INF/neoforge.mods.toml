@@ -1,0 +1,37 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "${mod_id}"
+version = "${mod_version}"
+displayName = "${mod_name}"
+description = "MineColonies の建物の枠と、村の範囲（占有チャンクと限界）を BlueMap に重ねて表示する。サーバー専用。"
+
+[[dependencies.${mod_id}]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "SERVER"
+
+[[dependencies.${mod_id}]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "SERVER"
+
+[[dependencies.${mod_id}]]
+modId = "minecolonies"
+type = "required"
+versionRange = "[1.1.9,)"
+ordering = "AFTER"
+side = "SERVER"
+
+[[dependencies.${mod_id}]]
+modId = "bluemap"
+type = "required"
+versionRange = "[0,)"
+ordering = "AFTER"
+side = "SERVER"
