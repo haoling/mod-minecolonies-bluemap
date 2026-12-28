@@ -2,6 +2,7 @@ package com.github.haoling.mcbluemap;
 
 import de.bluecolored.bluemap.api.BlueMapAPI;
 import net.minecraft.server.MinecraftServer;
+import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.ModContainer;
@@ -15,7 +16,7 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
 /** MineColonies の村を BlueMap に重ねる。サーバー専用。 */
-@Mod(McBlueMap.MOD_ID)
+@Mod(value = McBlueMap.MOD_ID, dist = Dist.DEDICATED_SERVER)
 public class McBlueMap {
     public static final String MOD_ID = "mcbluemap";
     private static final Logger LOG = LoggerFactory.getLogger(MOD_ID);
